@@ -2,8 +2,6 @@
 
 基于LEGO MINDSTORMS EV3的自动解魔方机器人。
 
-![MindCub3r](https://via.placeholder.com/600x400?text=MindCub3r+Image)
-
 ## 项目简介
 
 MindCub3r是一个使用LEGO MINDSTORMS EV3套件构建的自动解魔方机器人。该项目提供了构建指南和程序，使您能够创建一个可以自动扫描和解决3x3标准魔方的机器人。
@@ -87,7 +85,26 @@ MindCub3r是一个使用LEGO MINDSTORMS EV3套件构建的自动解魔方机器�
 
 ## 联系方式
 
-- 项目维护者: [您的名字]
-- 项目主页: [GitHub仓库链接]
+- 项目维护者: Yan
+- 项目主页: https://github.com/yan-istart/LEGO-MindCub3r
+- QQ: 410561938
+- 邮箱: 410561938@qq.com
 - MindCuber官方网站: http://mindcuber.com/mindcub3r/mindcub3r.html
 - MindCuber Facebook页面: https://www.facebook.com/lego.mindcuber
+
+## 支持与交流
+
+如果这个项目帮到了你，欢迎自愿请我喝杯咖啡。打赏完全自愿。
+
+<table>
+  <tr>
+    <th align="center">微信</th>
+    <th align="center">支付宝</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="./docs/sponsor/wechat.png" alt="微信" width="180" /></td>
+    <td align="center"><img src="./docs/sponsor/alipay.png" alt="支付宝" width="180" /></td>
+  </tr>
+</table>
+
+更多说明见 [SUPPORT.md](./SUPPORT.md)。

@@ -58,7 +58,7 @@ MindCub3r程序的主要模块：
 
 1. **获取代码**：
    - Fork GitHub仓库
-   - 克隆到本地：`git clone https://github.com/your-username/lego_cube.git`
+   - 克隆到本地：`git clone https://github.com/yan-istart/LEGO-MindCub3r.git`
 
 2. **创建分支**：
    - 创建新分支：`git checkout -b feature/your-feature-name`

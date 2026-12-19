@@ -41,5 +41,20 @@
 如有问题或建议，请通过以下方式获取支持：
 
 1. 在GitHub仓库提交Issue
-2. 访问[MindCuber官方网站](http://mindcuber.com/mindcub3r/mindcub3r.html)
-3. 在[MindCuber Facebook页面](https://www.facebook.com/lego.mindcuber)留言
+2. QQ：410561938
+3. 邮箱：410561938@qq.com
+4. 访问[MindCuber官方网站](http://mindcuber.com/mindcub3r/mindcub3r.html)
+5. 在[MindCuber Facebook页面](https://www.facebook.com/lego.mindcuber)留言
+
+如果这个项目帮到了你，欢迎自愿请我喝杯咖啡。打赏完全自愿。
+
+<table>
+  <tr>
+    <th align="center">微信</th>
+    <th align="center">支付宝</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="../docs/sponsor/wechat.png" alt="微信" width="180" /></td>
+    <td align="center"><img src="../docs/sponsor/alipay.png" alt="支付宝" width="180" /></td>
+  </tr>
+</table>
