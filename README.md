@@ -1,96 +1,75 @@
 # LEGO MindCub3r
 
-基于LEGO MINDSTORMS EV3的自动解魔方机器人。
+用 LEGO MINDSTORMS EV3 搭一台能自动扫描并还原三阶魔方的机器人。本仓库整理了构建说明、程序文件和中文语音版，基于 David Gilday 的 MindCub3r。
 
-## 项目简介
+## 它能做什么
 
-MindCub3r是一个使用LEGO MINDSTORMS EV3套件构建的自动解魔方机器人。该项目提供了构建指南和程序，使您能够创建一个可以自动扫描和解决3x3标准魔方的机器人。
+机器人会扫描魔方六个面，计算还原步骤，再自己转动魔方完成还原。中文版会用中文语音和屏幕提示引导放置魔方。
 
-### 特性
+- **适合**：已经有 EV3 套件，想做一台解魔方机器人的人
+- **需要**：EV3 主机、电机、颜色传感器，以及一个颜色清晰的三阶魔方
+- **第一次成功**：程序启动后按提示放上魔方，机器人完成扫描并开始还原
 
-- 自动扫描魔方的所有面
-- 使用高效算法计算解决方案
-- 自动执行解魔方的操作
-- 支持中文语音提示和显示
-- 可选的魔方打乱模式
+它不会教你手拧公式。它做的是机械扫描和自动还原。
 
-## 所需材料
+## 你需要准备什么
 
-您可以使用以下任一套件构建MindCub3r：
-- 单个LEGO MINDSTORMS EV3套件（产品编号31313，家庭版）
-- LEGO MINDSTORMS EV3教育核心套件和扩展套件组合（产品编号45544和45560）
+任选一套：
 
-## 安装说明
+- 单个 LEGO MINDSTORMS EV3 家庭版套件（31313）
+- EV3 教育核心套件 + 扩展套件（45544 和 45560）
 
-1. 按照构建指南组装MindCub3r机器人
-2. 下载适合您EV3主机的程序文件：
-   - 英文版: `MindCub3r-v2p2.ev3`
-   - 中文版: `cn/MindCub3r-v2p2-CN.ev3`
-3. 将程序文件传输到EV3主机
-4. 在EV3主机上运行程序
+先打开 [构建指南](docs/build_guide/README.md) 确认套件，再按仓库里的 [MindCub3r-v1p0.pdf](MindCub3r-v1p0.pdf) 逐步拼装。家庭版和教育版结构不同，不要混用步骤。
 
-更详细的安装说明可在[MindCuber官方网站](http://mindcuber.com/mindcub3r/mindcub3r.html)找到。
+## 从搭建到第一次还原
 
-## 使用方法
+1. 按构建指南组装机器人。家庭版和教育版的接线相同：端口 A 转盘电机，端口 B 翻转电机，端口 C 或 D 扫描臂电机，端口 1 颜色传感器，端口 4 红外传感器。
+2. 用 USB、蓝牙或 SD 卡把程序传到 EV3 主机。电脑端可用 [EV3 Lab](https://education.lego.com/en-us/downloads/mindstorms-ev3/software) 或 [EV3 Classroom](https://education.lego.com/en-us/downloads/mindstorms-ev3/software) 打开并下载程序：
+   - 英文提示：`MindCub3r-v2p2.ev3`
+   - 中文提示：`cn/MindCub3r-v2p2-CN.ev3`
+3. 在 EV3 主机上打开刚传入的程序并运行。
+4. 按屏幕或语音提示放置魔方。
+5. 等待扫描完成。机器人会计算步骤并还原魔方，结束后把魔方送回。
 
-1. 启动EV3主机上的MindCub3r程序
-2. 按照屏幕上的指示（或语音提示）放置魔方
-3. 机器人将自动扫描魔方的所有面
-4. 扫描完成后，机器人将计算解决方案并执行
-5. 解决完成后，机器人将返回魔方
+原版说明也可参考 [MindCub3r 官网](http://mindcuber.com/mindcub3r/mindcub3r.html)。
+
+## 中文版和英文版怎么选
+
+| 版本 | 程序文件 | 适合 |
+| --- | --- | --- |
+| 英文版 | `MindCub3r-v2p2.ev3` | 按原版英文提示操作 |
+| 中文版 | `cn/MindCub3r-v2p2-CN.ev3` | 需要中文界面和中文语音 |
+
+两个版本都支持扫描、求解、自动还原和可选的打乱模式。中文版说明见 [cn/README.md](cn/README.md)。
+
+## 使用时注意
+
+- 魔方颜色要清楚，环境光线不要过暗或反光太强。
+- 扫描不准时，先检查机械结构是否松动，再按程序提示校准颜色传感器。
+- 电机或传感器报错时，核对接线端口后重启 EV3。
+
+更多问题见 [FAQ](docs/FAQ.md) 和 [安全指南](docs/SAFETY_GUIDE.md)。
 
 ## 文档
 
-- [构建指南](docs/build_guide/README.md) - 详细的构建说明
-- [常见问题解答](docs/FAQ.md) - 解答常见问题
-- [安全指南](docs/SAFETY_GUIDE.md) - 安全使用建议
-- [开发指南](docs/DEVELOPMENT.md) - 开发者文档
-- [项目结构](docs/PROJECT_STRUCTURE.md) - 项目目录结构说明
-- [版本历史](CHANGELOG.md) - 详细的版本历史记录
-- [中文文档](cn/README.md) - 中文版说明文档
+- [构建指南](docs/build_guide/README.md)
+- [常见问题](docs/FAQ.md)
+- [安全指南](docs/SAFETY_GUIDE.md)
+- [开发指南](docs/DEVELOPMENT.md)
+- [项目结构](docs/PROJECT_STRUCTURE.md)
+- [版本历史](CHANGELOG.md)
+- [中文说明](cn/README.md)
 
-## 版本历史
+## 许可证与致谢
 
-请查看[CHANGELOG.md](CHANGELOG.md)获取详细的版本历史。
-
-## 贡献指南
-
-我们欢迎并感谢任何形式的贡献！如果您想为项目做出贡献，请：
-
-1. Fork本仓库
-2. 创建您的特性分支 (`git checkout -b feature/amazing-feature`)
-3. 提交您的更改 (`git commit -m '添加一些很棒的功能'`)
-4. 推送到分支 (`git push origin feature/amazing-feature`)
-5. 开启一个Pull Request
-
-更多详情请参阅[CONTRIBUTING.md](CONTRIBUTING.md)。
-
-## 贡献者
-
-感谢所有为项目做出贡献的人！请查看[CONTRIBUTORS.md](CONTRIBUTORS.md)获取完整的贡献者名单。
-
-## 许可证
-
-本项目采用MIT许可证 - 详情请参阅[LICENSE](LICENSE)文件。
-
-## 行为准则
-
-参与本项目即表示您同意遵守[行为准则](CODE_OF_CONDUCT.md)。
-
-## 致谢
-
-- 感谢David Gilday开发原始的MindCub3r项目
-- 感谢所有为项目做出贡献的开发者和测试者
-- 感谢LEGO MINDSTORMS平台提供的可能性
+本仓库文档按 MIT 许可证发布，详见 [LICENSE](LICENSE)。原始 MindCub3r 由 David Gilday 开发。使用 LEGO 套件时请同时遵守乐高官方说明。
 
 ## 联系方式
 
-- 项目维护者: Yan
-- 项目主页: https://github.com/yan-istart/LEGO-MindCub3r
-- QQ: 410561938
-- 邮箱: 410561938@qq.com
-- MindCuber官方网站: http://mindcuber.com/mindcub3r/mindcub3r.html
-- MindCuber Facebook页面: https://www.facebook.com/lego.mindcuber
+- 维护者：Yan
+- 项目主页：https://github.com/yan-istart/LEGO-MindCub3r
+- QQ：410561938
+- 邮箱：410561938@qq.com
 
 ## 支持与交流
 
